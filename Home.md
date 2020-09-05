@@ -9,4 +9,4 @@ We are a couple of data scientists navigating through a common data science lear
 
 We get together once a week to check our progress, brainstorm ideas, and work through roadblocks. 
 
-[Here](https://github.com/galileia/data-science-collaboration/wiki/Monthly-plans) is our monthly plan. 
+[Here](https://github.com/galileia/data-science-collaboration/wiki/Monthly-plans) are our monthly plans. 
